@@ -1,7 +1,7 @@
 # Plano: reduzir warnings e avaliar cache do CI
 
 - Status: ativo
-- Spec associada: não aplicável; manutenção operacional acompanhada pela [issue #8](https://github.com/pwdbymoral/casei/issues/8)
+- Spec associada: não aplicável; manutenção operacional acompanhada pela [issue #8](https://github.com/vinimvarjao/casei/issues/8)
 
 ## Objetivo
 
@@ -13,7 +13,7 @@ Eliminar ou justificar os warnings de manutenção observados no CI e melhorar o
 - O Biome informa que `linter.rules.recommended` está deprecated.
 - O Turbo informa que há tarefas sem outputs declarados para cache.
 - O Next.js informa que o build cache não está configurado.
-- Esses avisos não quebram o build atual e estão agrupados na [issue #8](https://github.com/pwdbymoral/casei/issues/8).
+- Esses avisos não quebram o build atual e estão agrupados na [issue #8](https://github.com/vinimvarjao/casei/issues/8).
 
 ## Abordagem
 
@@ -30,7 +30,7 @@ Tratar cada aviso separadamente, começando por reproduzir sua origem e preserva
 
 ## Rastreabilidade
 
-Os critérios de aceitação e a ordem de execução estão definidos na [issue #8](https://github.com/pwdbymoral/casei/issues/8). Cada alteração deve remover o warning correspondente ou registrar uma decisão explícita para mantê-lo, com validação de lint, tipos, testes e build.
+Os critérios de aceitação e a ordem de execução estão definidos na [issue #8](https://github.com/vinimvarjao/casei/issues/8). Cada alteração deve remover o warning correspondente ou registrar uma decisão explícita para mantê-lo, com validação de lint, tipos, testes e build.
 
 ## Riscos
 
